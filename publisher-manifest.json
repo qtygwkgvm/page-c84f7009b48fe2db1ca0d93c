@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "892c2fdc28e7d7fc5ad6afee",
+  "owner": "qtygwkgvm",
+  "repo": "page-c84f7009b48fe2db1ca0d93c",
+  "title": "飞兔",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "c84f7009b48fe2db1ca0d93c",
+      "a": "飞兔",
+      "b": "2027官方最新地址导航",
+      "entity": "飞兔",
+      "brand": "飞兔",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "19aa4687a28151f6454170ceb10d19114d3fe41186532b078a3a710b11fe401d",
+      "content": {
+        "primary_entity": "飞兔",
+        "keyword1": "飞兔",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，再导入订阅配置。",
+          "AI_CLIENTS_TITLE": "客户端适配选择",
+          "AI_CLOSING_TEXT": "飞兔提供多档订阅，按设备数量和流量需求选择即可开始使用。",
+          "AI_CLOSING_TITLE": "选择适合你的飞兔套餐",
+          "AI_DESCRIPTION": "，飞兔提供基础版、旗舰版和团队版三档订阅，覆盖每月 100GB 到 1000GB 流量与 3 到 20 台设备同时在线，适合个人多设备、家庭共享和小团队使用。各档均支持流媒体解锁与专线节点，可按月或按年付费，按年付享有更优价格。",
+          "AI_FEATURES_INTRO": "从设备数量、月流量和计费周期三个角度对比套餐。",
+          "AI_FEATURES_TITLE": "套餐核心维度",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用终端数量选择对应档位。",
+          "AI_FEATURE_TEXT_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按日常流量消耗确定合适容量。",
+          "AI_FEATURE_TEXT_3": "三档均可按月或按年付费，按年付价格更划算，长期使用可优先考虑年付方案。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TITLE_2": "月流量",
+          "AI_FEATURE_TITLE_3": "计费周期",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅导入，三步即可使用飞兔。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "飞兔专注海外网络加速，提供基础版、旗舰版和团队版三档订阅，满足个人多设备、家庭共享与小型团队的连接需求。各档均支持流媒体解锁与专线节点，按月或按年付费灵活选择。",
+          "AI_HERO_SUBTITLE": "飞兔海外加速订阅服务",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "月流量 100GB 至 1000GB 可选",
+          "AI_HIGHLIGHT_3": "支持流媒体解锁与专线节点",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流量与设备数，团队版提供大流量和多设备支持，可按年付节省费用。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据设备数量和每月流量需求，在基础版、旗舰版、团队版中选择合适档位。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端适配要求，查看对应平台的订阅导入说明。",
+          "AI_STEP_TEXT_3": "依照客户端文档完成订阅配置，即可在所选设备上使用飞兔加速。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "飞兔海外加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "飞兔套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "飞兔提供三档套餐，可根据使用情况调整。具体升级方式与计费差异请参照购买页面说明，或联系客户支持确认。",
+          "AI_FAQ_QUESTION_2": "一台设备可以同时登录多个账号吗？",
+          "AI_FAQ_ANSWER_2": "飞兔按套餐限制同时在线设备数量，同一订阅在限定设备数内可同时使用，超出数量需升级套餐或调整使用设备。",
+          "AI_FAQ_QUESTION_3": "旗舰版的IPLC专线适合什么场景？",
+          "AI_FAQ_ANSWER_3": "旗舰版含IPLC专线游戏加速优化，适合对延迟敏感的游戏或实时交互场景，同时提供5台设备与300GB月流量。",
+          "AI_FAQ_QUESTION_4": "按年付费比按月付费便宜多少？",
+          "AI_FAQ_ANSWER_4": "以基础版为例，按月15元，按年150元，节省两个月费用。旗舰版年付350元，团队版年付850元，各有优惠。",
+          "AI_FAQ_QUESTION_5": "团队版支持哪些定制功能？",
+          "AI_FAQ_ANSWER_5": "团队版提供VIP专属高带宽节点、企业定制路由和专属客户经理服务，适合20台设备以内的团队协作使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bjworldlink.cn",
+    "host": "bjworldlink.cn"
+  },
+  "file_hashes": {
+    "index.html": "f8652a11682db15eaa2b86b005004574be81afa9813b3ae5bdb0375e85dc7b96",
+    "sitemap.xml": "6f6fc2168c9fa239a82a324c30f50a65d713cba0e7af7eb0533587fffff99c76",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "31839337516a2e3658bb1ec1ed85ec8370e708a7fd3dc84ce3a890c0440ce76d",
+    "robots.txt": "026ae91719eabde28c612d66c35bab941935fe4986aa8fd9dfa6f116500ebf2c",
+    "0a3d0d4445db0bc761b93e745e1edad6.txt": "3e9b28986e479c40b3cbe467b5287a420a4dc3d83eaa120afa75f22dc96260a5"
+  },
+  "revision": "ad411528051f8c91b88d95bf6461b0466f40df021447170360454b225a89c561"
+}
